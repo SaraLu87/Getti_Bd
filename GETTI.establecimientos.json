@@ -1,0 +1,413 @@
+[{
+  "_id": {
+    "$oid": "69e54006bb6019ad0997146e"
+  },
+  "nombre": "Café Cauca",
+  "descripcion": "Un lugar agradable para tomar café",
+  "tipo": "cafe",
+  "tipoComida": "postres",
+  "direccion": "Centro de Popayán",
+  "horarioAtencion": "8am - 8pm",
+  "ubicacion": {
+    "type": "Point",
+    "coordinates": [
+      2.4428058275083058,
+      -76.60551275740349
+    ]
+  },
+  "promedioCalificacion": 0,
+  "cantidadResenas": 0,
+  "creadoPor": {
+    "$oid": "69e53edfbb6019ad0997146a"
+  },
+  "activo": true,
+  "fechaCreacion": {
+    "$date": "2026-04-19T20:50:14.002Z"
+  },
+  "__v": 0,
+  "etiquetas": [
+    "cafés",
+    "",
+    "inmersión",
+    "Prensa Francesa",
+    "Chemex",
+    "pasteles",
+    "panadería",
+    "reuniones de trabajo",
+    "capuchino"
+  ],
+  "visualizaciones": 2
+},
+{
+  "_id": {
+    "$oid": "69e5416ebb6019ad09971470"
+  },
+  "nombre": "Gratta cocina fusión",
+  "descripcion": "Comida tradicional con ingredientes frescos",
+  "tipo": "restaurante",
+  "tipoComida": "colombiana",
+  "direccion": "barrio Modelo",
+  "horarioAtencion": "12am - 8pm",
+  "ubicacion": {
+    "type": "Point",
+    "coordinates": [
+      -76.60674304670101,
+      2.446193843647165
+    ]
+  },
+  "promedioCalificacion": 0,
+  "cantidadResenas": 0,
+  "creadoPor": {
+    "$oid": "69e53edfbb6019ad0997146a"
+  },
+  "activo": true,
+  "fechaCreacion": {
+    "$date": "2026-04-19T20:56:14.778Z"
+  },
+  "__v": 0,
+  "etiquetas": [
+    "commida de mar",
+    "cocteles",
+    "pezcado",
+    "asados",
+    "eventos",
+    "cumpleaños",
+    "aniversarios",
+    "postres",
+    "pasta"
+  ],
+  "visualizaciones": 1
+},
+{
+  "_id": {
+    "$oid": "69e543ebbb6019ad09971472"
+  },
+  "nombre": "Canoa y mar",
+  "descripcion": "Comida tradicional del pacífico caucano",
+  "tipo": "restaurante",
+  "tipoComida": "Pacífico caucano",
+  "direccion": "barrio Centro",
+  "horarioAtencion": "12am - 8pm",
+  "ubicacion": {
+    "type": "Point",
+    "coordinates": [
+      2.443439107433309,
+      -76.60724892001242
+    ]
+  },
+  "promedioCalificacion": 0,
+  "cantidadResenas": 0,
+  "creadoPor": {
+    "$oid": "69e53edfbb6019ad0997146a"
+  },
+  "activo": true,
+  "fechaCreacion": {
+    "$date": "2026-04-19T21:06:51.439Z"
+  },
+  "__v": 0,
+  "etiquetas": [
+    "mariscos",
+    "cazuela de mariscos",
+    "pezcado",
+    "buen sazón",
+    "eventos",
+    "cumpleaños",
+    "aniversarios",
+    "langostinos",
+    "langosta",
+    "comida de mar"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69e545b4bb6019ad09971474"
+  },
+  "nombre": "La Cosecha parrillada",
+  "descripcion": "Asados y comida tradicional",
+  "tipo": "restaurante",
+  "tipoComida": "colombiana",
+  "direccion": "barrio Campamento",
+  "horarioAtencion": "12am - 11pm",
+  "ubicacion": {
+    "type": "Point",
+    "coordinates": [
+      -76.5983883425015,
+      2.4606093788888592
+    ]
+  },
+  "promedioCalificacion": 0,
+  "cantidadResenas": 0,
+  "creadoPor": {
+    "$oid": "69e53f95bb6019ad0997146c"
+  },
+  "activo": true,
+  "fechaCreacion": {
+    "$date": "2026-04-19T21:14:28.478Z"
+  },
+  "__v": 0,
+  "etiquetas": [
+    "asados",
+    "comida típica",
+    "carantanta",
+    "pezcado",
+    "comida de mar",
+    "eventos",
+    "cumpleaños",
+    "aniversario",
+    "grados",
+    "bandeja paisa"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69e546bdbb6019ad09971476"
+  },
+  "nombre": "DIZI",
+  "descripcion": "Variedad en platos",
+  "tipo": "restaurante y bar",
+  "tipoComida": "Cocina de autor",
+  "direccion": "barrio Ciudad Jardin",
+  "horarioAtencion": "12am - 11pm",
+  "ubicacion": {
+    "type": "Point",
+    "coordinates": [
+      -76.59556419046676,
+      2.4560202333128838
+    ]
+  },
+  "promedioCalificacion": 0,
+  "cantidadResenas": 0,
+  "creadoPor": {
+    "$oid": "69e53f95bb6019ad0997146c"
+  },
+  "activo": false,
+  "fechaCreacion": {
+    "$date": "2026-04-19T21:18:53.125Z"
+  },
+  "__v": 0,
+  "etiquetas": [
+    "asados",
+    "pezcado",
+    "comida de mar",
+    "eventos",
+    "cumpleaños",
+    "aniversario",
+    "grados",
+    "camarones",
+    "bar",
+    "cocteles"
+  ]
+},
+{
+  "_id": {
+    "$oid": "69e6da768ce89ba9e11bde27"
+  },
+  "nombre": "LAa Casona",
+  "descripcion": "Variedad en platos",
+  "tipo": "restaurante típico",
+  "tipoComida": "Cocina caucana",
+  "direccion": "barrio Centro",
+  "horarioAtencion": "10am - 11pm",
+  "ubicacion": {
+    "type": "Point",
+    "coordinates": [
+      -76.59556419046677,
+      2.4560202333128838
+    ]
+  },
+  "etiquetas": [],
+  "promedioCalificacion": 0,
+  "cantidadResenas": 0,
+  "creadoPor": {
+    "$oid": "69e53f95bb6019ad0997146c"
+  },
+  "activo": true,
+  "fechaCreacion": {
+    "$date": "2026-04-21T02:01:26.613Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0286321e00ba99a9d800d6"
+  },
+  "nombre": "DON HIDALGO",
+  "descripcion": "Restaurante de alta cocina ",
+  "tipo": "restaurante",
+  "tipoComida": "gastronomía variada",
+  "direccion": "Terraplaza local 306",
+  "horarioAtencion": "11am - 12pm",
+  "ubicacion": {
+    "type": "Point",
+    "coordinates": [
+      -76.55994147070524,
+      2.4868576931561437
+    ]
+  },
+  "etiquetas": [
+    "Comisa de mar",
+    "mariscos",
+    "comida mexica",
+    "asados",
+    "licores",
+    "postres",
+    "cocteles",
+    "fechas especiales",
+    "aniversario",
+    "cumpleaños",
+    "grado"
+  ],
+  "promedioCalificacion": 0,
+  "cantidadResenas": 0,
+  "creadoPor": {
+    "$oid": "6a0144d0a41417e01818bdc1"
+  },
+  "activo": true,
+  "fechaCreacion": {
+    "$date": "2026-05-12T01:45:22.447Z"
+  },
+  "__v": 0,
+  "empresarioAsignado": {
+    "$oid": "6a027e001e00ba99a9d800aa"
+  },
+  "visualizaciones": 1
+},
+{
+  "_id": {
+    "$oid": "6a028a8c1e00ba99a9d800e6"
+  },
+  "nombre": "La cosecha de Diego",
+  "descripcion": "Es un restaurante pensado en degustar los mejores sabores de la gastronomía payanes, en este lugar podrá disfritar de todos los platos típicos, puede reservar, tenemos decoración para eventos, pasabocas para fiestas o reuniones. \nHorario de atención martes a domingo de 09:00 am a las 10:00 pm.",
+  "tipo": "café",
+  "tipoComida": "fritos",
+  "direccion": "Uniautonoma",
+  "horarioAtencion": "10am - 6pm",
+  "ubicacion": {
+    "type": "Point",
+    "coordinates": [
+      -76.55994147070524,
+      2.4868576931561437
+    ]
+  },
+  "etiquetas": [
+    "cafés",
+    "inmersión",
+    "Prensa Francesa",
+    "Chemex",
+    "pasteles",
+    "panadería",
+    "reuniones de trabajo",
+    "capuchino"
+  ],
+  "promedioCalificacion": 5,
+  "cantidadResenas": 1,
+  "creadoPor": {
+    "$oid": "6a0144d0a41417e01818bdc1"
+  },
+  "activo": true,
+  "fechaCreacion": {
+    "$date": "2026-05-12T02:03:56.438Z"
+  },
+  "__v": 0,
+  "empresarioAsignado": {
+    "$oid": "6a028b481e00ba99a9d800ed"
+  },
+  "portada": "/uploads/1778804566662-1338eb81401861c3.jpg",
+  "imagenes": [
+    "/uploads/1778804566695-f81078839d8e2a9c.jpg",
+    "/uploads/1778804566701-eed05446be49c8e7.jpeg",
+    "/uploads/1779759529307-51a346a8eb50bede.jpg",
+    "/uploads/1779759820549-d9c769f5b6378ded.jpg"
+  ],
+  "imagenMenu": "/uploads/1779760045471-68c58380ebde8cf5.jpg",
+  "visualizaciones": 5
+},
+{
+  "_id": {
+    "$oid": "6a1500f4558f149f41f135ff"
+  },
+  "nombre": "E l Sotareño",
+  "descripcion": "El mejor ambiente de la ciudad, en un solo lugar, ",
+  "tipo": "bar",
+  "tipoComida": "Bebidas alcoholicas",
+  "direccion": "Centro de Popayán",
+  "horarioAtencion": "11am - 12pm",
+  "ubicacion": {
+    "type": "Point",
+    "coordinates": [
+      -76.55994147070524,
+      2.4868576931561437
+    ]
+  },
+  "etiquetas": [
+    "cervezas importadas",
+    "cerveza",
+    "coteles",
+    "licores",
+    "salsa",
+    "baladas",
+    "musica romantica",
+    "clasica",
+    "pasado",
+    "antigua",
+    "buena musuca"
+  ],
+  "imagenes": [],
+  "promedioCalificacion": 0,
+  "cantidadResenas": 0,
+  "creadoPor": {
+    "$oid": "6a0144d0a41417e01818bdc1"
+  },
+  "visualizaciones": 0,
+  "activo": true,
+  "fechaCreacion": {
+    "$date": "2026-05-26T02:09:56.211Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a150218558f149f41f13610"
+  },
+  "nombre": "La Rola",
+  "descripcion": "Escucha el mejor rock de la ciudada",
+  "tipo": "restaurante",
+  "tipoComida": "Bebidas alcohólicas",
+  "direccion": "Campanario",
+  "horarioAtencion": "11am - 12pm",
+  "ubicacion": {
+    "type": "Point",
+    "coordinates": [
+      -76.55994147070524,
+      2.4868576931561437
+    ]
+  },
+  "etiquetas": [
+    "cervezas importadas",
+    "cerveza",
+    "cóteles",
+    "licores",
+    "salsa",
+    "baladas",
+    "musica romántica",
+    "clásica",
+    "pasado",
+    "antigua",
+    "buena musuca"
+  ],
+  "imagenes": [
+    "/uploads/1779761788423-b0060e237122a645.jpg"
+  ],
+  "promedioCalificacion": 0,
+  "cantidadResenas": 0,
+  "creadoPor": {
+    "$oid": "6a0144d0a41417e01818bdc1"
+  },
+  "visualizaciones": 1,
+  "activo": true,
+  "fechaCreacion": {
+    "$date": "2026-05-26T02:14:48.608Z"
+  },
+  "__v": 0,
+  "portada": "/uploads/1779761754088-5bf863a25678e1c5.jpg"
+}]

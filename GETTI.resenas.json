@@ -1,0 +1,90 @@
+[{
+  "_id": {
+    "$oid": "69e54873bb6019ad09971479"
+  },
+  "establecimientoId": {
+    "$oid": "69e54006bb6019ad0997146e"
+  },
+  "usuarioId": {
+    "$oid": "69e535a0bb6019ad09971460"
+  },
+  "comentario": "Excelente café y muy buen ambiente",
+  "calificacion": 5,
+  "activo": true,
+  "fechaCreacion": {
+    "$date": "2026-04-19T21:26:11.466Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69e5488cbb6019ad0997147b"
+  },
+  "establecimientoId": {
+    "$oid": "69e5416ebb6019ad09971470"
+  },
+  "usuarioId": {
+    "$oid": "69e5374ebb6019ad09971462"
+  },
+  "comentario": "La comida es buena pero el servicio puede mejorar",
+  "calificacion": 3,
+  "activo": true,
+  "fechaCreacion": {
+    "$date": "2026-04-19T21:26:36.735Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69e548aebb6019ad0997147d"
+  },
+  "establecimientoId": {
+    "$oid": "69e543ebbb6019ad09971472"
+  },
+  "usuarioId": {
+    "$oid": "69e5376dbb6019ad09971464"
+  },
+  "comentario": "Muy buena comida del pacífico, recomendado",
+  "calificacion": 4,
+  "activo": true,
+  "fechaCreacion": {
+    "$date": "2026-04-19T21:27:10.082Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69e6db758ce89ba9e11bde2d"
+  },
+  "establecimientoId": {
+    "$oid": "69e6da768ce89ba9e11bde27"
+  },
+  "usuarioId": {
+    "$oid": "69e5376dbb6019ad09971464"
+  },
+  "comentario": "NO LO RECOMIENDO, MAL SERVICIO",
+  "calificacion": 1,
+  "activo": true,
+  "fechaCreacion": {
+    "$date": "2026-04-21T02:05:41.134Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a066b86945fb7cb6330d8c8"
+  },
+  "establecimientoId": {
+    "$oid": "6a028a8c1e00ba99a9d800e6"
+  },
+  "usuarioId": {
+    "$oid": "6a0667fd80e3f6bec565e100"
+  },
+  "comentario": "Excelente servicio, volvería siempre!!",
+  "calificacion": 5,
+  "activo": true,
+  "fechaCreacion": {
+    "$date": "2026-05-15T00:40:38.611Z"
+  },
+  "__v": 0
+}]

@@ -1,0 +1,282 @@
+[{
+  "_id": {
+    "$oid": "69e535a0bb6019ad09971460"
+  },
+  "nombre": "Maria",
+  "correo": "maria1@test.com",
+  "contrasena": "123",
+  "rol": "usuario",
+  "verificado": true,
+  "activo": true,
+  "fechaCreacion": {
+    "$date": "2026-04-19T20:05:52.636Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69e5374ebb6019ad09971462"
+  },
+  "nombre": "Matthias",
+  "correo": "matthias123@test.com",
+  "contrasena": "12345",
+  "rol": "usuario",
+  "verificado": true,
+  "activo": true,
+  "fechaCreacion": {
+    "$date": "2026-04-19T20:13:02.170Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69e5376dbb6019ad09971464"
+  },
+  "nombre": "Angel",
+  "correo": "angel53@test.com",
+  "contrasena": "54321",
+  "rol": "usuario",
+  "verificado": true,
+  "activo": true,
+  "fechaCreacion": {
+    "$date": "2026-04-19T20:13:33.394Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69e53edfbb6019ad0997146a"
+  },
+  "nombre": "Empresa1",
+  "correo": "empresa@test.com",
+  "contrasena": "123",
+  "rol": "empresario",
+  "verificado": true,
+  "activo": true,
+  "fechaCreacion": {
+    "$date": "2026-04-19T20:45:19.747Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69e53f95bb6019ad0997146c"
+  },
+  "nombre": "Empresa2",
+  "correo": "empresados@test.com",
+  "contrasena": "321",
+  "rol": "empresario",
+  "verificado": true,
+  "activo": true,
+  "fechaCreacion": {
+    "$date": "2026-04-19T20:48:21.102Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a013ad17e0ba95551cceea6"
+  },
+  "nombre": "Sara Muñoz",
+  "correo": "sara@hotmail.com",
+  "contrasena": "$2b$10$uCnvm4nNFgUZ1gjxBEkjB..Pyygi2j/1E2IfsLIQtFRCUTdVrD2Y2",
+  "rol": "usuario",
+  "estado": "pendiente",
+  "verificado": false,
+  "fechaCreacion": {
+    "$date": "2026-05-11T02:11:29.227Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a01413d7e0ba95551cceeaa"
+  },
+  "nombre": "sara munoz",
+  "correo": "saralu123@hotmail.com",
+  "contrasena": "$2b$10$dpia0RA4KubvNYKeDnXOBOw/V/0OmuYfHCXWYbkzk9yXMsKXOT3YO",
+  "rol": "usuario",
+  "estado": "pendiente",
+  "verificado": false,
+  "fechaCreacion": {
+    "$date": "2026-05-11T02:38:53.301Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0141d8d4a87ab1603f0518"
+  },
+  "nombre": "MARIA FERNANDA",
+  "correo": "mafer@hotmail.com",
+  "contrasena": "$2b$10$ixw1Zi7fmIH.8iZVdfANUe0jN1ul8bjDenClvfv6CrZ7cDzoEp5MK",
+  "rol": "usuario",
+  "estado": "aprobado",
+  "verificado": false,
+  "fechaCreacion": {
+    "$date": "2026-05-11T02:41:28.643Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a01426da41417e01818bdbe"
+  },
+  "nombre": "ANDREA MARTINEZ",
+  "correo": "andre@gmail.com",
+  "contrasena": "$2b$10$arT71Qh.Qy/a.oLbDQigae7FlI3fcZWJXosJNMpC/kTQvDOqKb3Y2",
+  "rol": "usuario",
+  "estado": "aprobado",
+  "verificado": false,
+  "fechaCreacion": {
+    "$date": "2026-05-11T02:43:57.141Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0144d0a41417e01818bdc1"
+  },
+  "nombre": "Prueba Prueba",
+  "correo": "prueba@gmail.com",
+  "contrasena": "$2b$10$PKUJulxPBTuKqp9vUyweuuESkhdd.jFHmWmBuqZhapTbcIWniunce",
+  "rol": "admin",
+  "estado": "aprobado",
+  "verificado": false,
+  "fechaCreacion": {
+    "$date": "2026-05-11T02:54:08.452Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a027e001e00ba99a9d800aa"
+  },
+  "nombre": "NATALIA BELTRAN",
+  "correo": "hidalgo@gmail.com",
+  "contrasena": "$2b$10$t/3uhS2XExUbiZ0DHLs6BO5fsOw6tEtG4Kpz4OXpo6KEFtnbhvPB.",
+  "rol": "empresario",
+  "estado": "aprobado",
+  "verificado": false,
+  "fechaCreacion": {
+    "$date": "2026-05-12T01:10:24.354Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a028b481e00ba99a9d800ed"
+  },
+  "nombre": "maria cano",
+  "correo": "maria@gmail.com",
+  "contrasena": "$2b$10$RxbdNJyLg/UL0y0.7KMfG.JjzNgjaX00sOzZZ0bdd1/CGwfPUBz4C",
+  "rol": "empresario",
+  "estado": "aprobado",
+  "verificado": false,
+  "fechaCreacion": {
+    "$date": "2026-05-12T02:07:04.020Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a05563c6940b339d04e7827"
+  },
+  "nombre": "ANDRES FRANCO",
+  "correo": "andresf@hotmail.com",
+  "contrasena": "$2b$10$JwApQEEVp55Fu5wpP6wkTugVB4iWo3D8Nm2ai59zYOJB/kGk.irHC",
+  "rol": "usuario",
+  "estado": "aprobado",
+  "verificado": true,
+  "fechaCreacion": {
+    "$date": "2026-05-14T04:57:32.009Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a05569d6940b339d04e782d"
+  },
+  "nombre": "BOSQUE Y CIELO",
+  "correo": "bosqueycielo@gmail.com",
+  "contrasena": "$2b$10$gUyk9W0GbbYzN0J5Cyuvke4YEuMabuGTM.Df3gJzXfj1I7AIS0PgC",
+  "rol": "empresario",
+  "estado": "pendiente",
+  "verificado": false,
+  "codigoVerificacion": "758662",
+  "codigoExpiracion": {
+    "$date": "2026-05-14T05:14:09.635Z"
+  },
+  "fechaCreacion": {
+    "$date": "2026-05-14T04:59:09.635Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0557366940b339d04e7830"
+  },
+  "nombre": "La Rola",
+  "correo": "tierrabella123@gmail.com",
+  "contrasena": "$2b$10$DuL7kMcObNBujoc7NZZ9Ueyh98LmOnpmAs/b6mQwIWoPSR.DIB9.a",
+  "rol": "empresario",
+  "estado": "aprobado",
+  "verificado": false,
+  "codigoVerificacion": "494685",
+  "codigoExpiracion": {
+    "$date": "2026-05-14T05:16:42.774Z"
+  },
+  "fechaCreacion": {
+    "$date": "2026-05-14T05:01:42.774Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a065bc02d14887f9260b056"
+  },
+  "nombre": "EL SOTAREÑO",
+  "correo": "elsotareno@gmail.com",
+  "contrasena": "$2b$10$lQvnbAsWSHf5R5y54Gg/Ue37XeAeaRwRRl0iBjA20G3D/NfDo8Aue",
+  "rol": "empresario",
+  "estado": "aprobado",
+  "verificado": false,
+  "codigoVerificacion": "697895",
+  "codigoExpiracion": {
+    "$date": "2026-05-14T23:48:20.364Z"
+  },
+  "fechaCreacion": {
+    "$date": "2026-05-14T23:33:20.364Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a065bfd2d14887f9260b05a"
+  },
+  "nombre": "EL SOTAREÑO",
+  "correo": "sotareno@gmail.com",
+  "contrasena": "$2b$10$ROnJWOPE0RreT3caMW7GNuC9OoD8Y7UPxEHDpl3q4gk.Hmd9jk4dy",
+  "rol": "empresario",
+  "estado": "aprobado",
+  "verificado": true,
+  "fechaCreacion": {
+    "$date": "2026-05-14T23:34:21.902Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6a0667fd80e3f6bec565e100"
+  },
+  "nombre": "Juan pablo Valencia",
+  "correo": "juanpv@gmail.com",
+  "contrasena": "$2b$10$ekIMc9rB9C27DIlcbk3GhO4iorUjzCwyclPlEwJ3WMy/UHFp8gCg6",
+  "rol": "usuario",
+  "estado": "aprobado",
+  "verificado": true,
+  "fechaCreacion": {
+    "$date": "2026-05-15T00:25:33.406Z"
+  },
+  "__v": 0
+}]
